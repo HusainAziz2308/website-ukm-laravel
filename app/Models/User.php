@@ -29,4 +29,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function ukm()
+    {
+        return $this->belongsTo(Ukm::class);
+    }
 }
